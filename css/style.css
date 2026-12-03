@@ -720,6 +720,57 @@ a {
         filter 600ms ease;
 }
 
+
+.trend-left,
+.trend-top-img,
+.trend-small {
+    position: relative;
+}
+
+.trend-caption {
+    position: absolute;
+
+    left: 0;
+    right: 0;
+    bottom: 0;
+
+    padding: 45px 25px 25px;
+
+    color: white;
+
+    background: linear-gradient(
+        to top,
+        rgba(0, 0, 0, .85),
+        transparent
+    );
+
+    opacity: 0;
+
+    transform: translateY(20px);
+
+    transition:
+        opacity 300ms ease,
+        transform 300ms ease;
+}
+
+.trend-left:hover .trend-caption,
+.trend-top-img:hover .trend-caption,
+.trend-small:hover .trend-caption {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.trend-caption h3 {
+    margin: 0 0 8px;
+    font-size: 22px;
+}
+
+.trend-caption p {
+    margin: 0;
+    font-size: 13px;
+}
+
+
 .trend-left:hover .trend-img,
 .trend-top-img:hover .trend-img,
 .trend-small:hover .trend-img {
@@ -1532,7 +1583,7 @@ a {
     }
 
     .drops-card,
-    .drops-card-big {
+    .drops-card-big {   
         height: 400px;
     }
 
